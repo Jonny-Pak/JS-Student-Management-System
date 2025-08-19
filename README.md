@@ -1,4 +1,4 @@
-# DỰ ÁN HỆ THỐNG QUẢN SINH VIÊN
+# DỰ ÁN HỆ THỐNG QUẢN LÝ SINH VIÊN
 
  - Lê Ngọc Thuận
  - Sử dụng Nodejs / JavaScript / Express / CSS / HTML 
